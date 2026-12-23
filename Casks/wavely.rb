@@ -1,9 +1,9 @@
 cask "wavely" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.5.5"
-  sha256 arm:   "e8a58626353f887bf0d5e744348f1b966d009cfd8689ae726c2c1c1bdd79f0ef",
-         intel: "e23dd48910ce283b65582a7dfa94d947e65fef6214643dbaa342b1e558e0361b"
+  version "0.5.6"
+  sha256 arm:   "a97530180671a1d79c55657f2f27e633b1bd9025ce1b73b876885936b769a120",
+         intel: "c0e750cc2bc1d653f345538a5015620afba6051e78b3099bc9a877a166462874"
 
   url "https://github.com/mukunddmadhavv/wavely-releases/releases/download/v#{version}/Outreach-#{version}-mac-#{arch}.dmg"
   name "Wavely"
